@@ -1,6 +1,6 @@
 ### Hi there 👋
 
- 🔭 I’m currently working on PHP - Laravel 
+ 🔭 Software Developer | Transitioning to SAP
 
   📫 How to reach me: emredikmen002@gmail.com
 
